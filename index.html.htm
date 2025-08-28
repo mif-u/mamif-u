@@ -1,0 +1,312 @@
+<html class="scroll-smooth" lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   MA Miftahul Ulum - Pengumpulan Tugas &amp; Absensi
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+https://docs.google.com/forms/d/e/1FAIpQLScaNbxV9OA2F1MC8WMWA7jPMYK0M8M6CtjuF_HTeFp3fVZeGQ/viewform?usp=header      
+font-family: 'Inter', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-gray-50 min-h-screen flex flex-col">
+  <header class="bg-blue-900 text-white shadow-md sticky top-0 z-50">
+   <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row md:items-center md:justify-between">
+    <div class="flex items-center space-x-3">
+     <img alt="Logo MA Miftahul Ulum, a green and white emblem with Islamic geometric patterns" class="w-12 h-12 rounded" height="48" src="https://storage.googleapis.com/a1aa/image/789b9988-695b-42da-004c-a80f949603f3.jpg" width="48"/>
+     <h1 class="text-2xl font-semibold">
+      MA Miftahul Ulum
+     </h1>
+    </div>
+    <nav class="mt-3 md:mt-0">
+     <ul class="flex flex-col md:flex-row md:space-x-8 text-sm md:text-base font-medium">
+      <li>
+       <a class="hover:text-yellow-400 transition" href="#tugas">
+        Pengumpulan Tugas
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-yellow-400 transition" href="#absensi">
+        Absensi Siswa
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-yellow-400 transition" href="#kelas">
+        Kelas
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-yellow-400 transition flex items-center" href="#kontak">
+        <i class="fab fa-whatsapp mr-2 text-green-400">
+        </i>
+        Kontak WA
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="flex-grow container mx-auto px-4 py-8 space-y-16">
+   <!-- Pengumpulan Tugas Section -->
+   <section class="bg-white rounded-lg shadow p-6" id="tugas">
+    <h2 class="text-3xl font-semibold mb-6 text-blue-900">
+     Pengumpulan Tugas Siswa
+    </h2>
+    <form action="#" class="space-y-6 max-w-lg mx-auto" enctype="multipart/form-data" method="POST">
+     <div>
+      <label class="block text-gray-700 font-semibold mb-1" for="nama">
+       Nama Lengkap
+      </label>
+      <input class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="nama" name="nama" placeholder="Masukkan nama lengkap" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-1" for="kelas">
+       Kelas
+      </label>
+      <select class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="kelas" name="kelas" required="">
+       <option disabled="" selected="" value="">
+        Pilih kelas
+       </option>
+       <optgroup label="Kelas X">
+        <option value="X">
+         X
+        </option>
+       </optgroup>
+       <optgroup label="Kelas XI">
+        <option value="XI-1">
+         XI-1
+        </option>
+        <option value="XI-2">
+         XI-2
+        </option>
+       </optgroup>
+       <optgroup label="Kelas XII">
+        <option value="XII-1">
+         XII-1
+        </option>
+        <option value="XII-2">
+         XII-2
+        </option>
+        <option value="XII-3">
+         XII-3
+        </option>
+       </optgroup>
+      </select>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-1" for="mataPelajaran">
+       Mata Pelajaran
+      </label>
+      <input class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="mataPelajaran" name="mataPelajaran" placeholder="Masukkan mata pelajaran" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-1" for="tugasFile">
+       Upload File Tugas
+      </label>
+      <input accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.jpg,.jpeg,.png" class="w-full text-gray-700" id="tugasFile" name="tugasFile" required="" type="file"/>
+     </div>
+     <button class="bg-blue-900 text-white font-semibold px-6 py-3 rounded hover:bg-yellow-400 hover:text-blue-900 transition w-full" type="submit">
+      Kirim Tugas
+     </button>
+    </form>
+   </section>
+   <!-- Absensi Siswa Section -->
+   <section class="bg-white rounded-lg shadow p-6" id="absensi">
+    <h2 class="text-3xl font-semibold mb-6 text-blue-900">
+     Absensi Siswa
+    </h2>
+    <form action="#" class="space-y-6 max-w-lg mx-auto" method="POST">
+     <div>
+      <label class="block text-gray-700 font-semibold mb-1" for="namaAbsensi">
+       Nama Lengkap
+      </label>
+      <input class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="namaAbsensi" name="namaAbsensi" placeholder="Masukkan nama lengkap" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-1" for="kelasAbsensi">
+       Kelas
+      </label>
+      <select class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="kelasAbsensi" name="kelasAbsensi" required="">
+       <option disabled="" selected="" value="">
+        Pilih kelas
+       </option>
+       <optgroup label="Kelas X">
+        <option value="X">
+         X
+        </option>
+       </optgroup>
+       <optgroup label="Kelas XI">
+        <option value="XI-1">
+         XI-1
+        </option>
+        <option value="XI-2">
+         XI-2
+        </option>
+       </optgroup>
+       <optgroup label="Kelas XII">
+        <option value="XII-1">
+         XII-1
+        </option>
+        <option value="XII-2">
+         XII-2
+        </option>
+        <option value="XII-3">
+         XII-3
+        </option>
+       </optgroup>
+      </select>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-1" for="tanggal">
+       Tanggal Absensi
+      </label>
+      <input class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="tanggal" name="tanggal" required="" type="date"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-1">
+       Status Kehadiran
+      </label>
+      <div class="flex space-x-6">
+       <label class="inline-flex items-center">
+        <input class="form-radio text-blue-900" name="status" required="" type="radio" value="Hadir"/>
+        <span class="ml-2">
+         Hadir
+        </span>
+       </label>
+       <label class="inline-flex items-center">
+        <input class="form-radio text-blue-900" name="status" type="radio" value="Izin"/>
+        <span class="ml-2">
+         Izin
+        </span>
+       </label>
+       <label class="inline-flex items-center">
+        <input class="form-radio text-blue-900" name="status" type="radio" value="Sakit"/>
+        <span class="ml-2">
+         Sakit
+        </span>
+       </label>
+       <label class="inline-flex items-center">
+        <input class="form-radio text-blue-900" name="status" type="radio" value="Alpa"/>
+        <span class="ml-2">
+         Alpa
+        </span>
+       </label>
+      </div>
+     </div>
+     <button class="bg-blue-900 text-white font-semibold px-6 py-3 rounded hover:bg-yellow-400 hover:text-blue-900 transition w-full" type="submit">
+      Kirim Absensi
+     </button>
+    </form>
+   </section>
+   <!-- Kelas Section -->
+   <section class="bg-white rounded-lg shadow p-6" id="kelas">
+    <h2 class="text-3xl font-semibold mb-6 text-blue-900">
+     Daftar Kelas
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+     <!-- Kelas X -->
+     <div class="border border-gray-300 rounded-lg p-5 shadow-sm bg-blue-50">
+      <h3 class="text-xl font-semibold mb-3 text-blue-900">
+       Kelas X
+      </h3>
+      <ul class="list-disc list-inside space-y-1 text-gray-700">
+       <li>
+        Kelas X (1 kelas)
+       </li>
+      </ul>
+      <img alt="Siswa kelas X sedang belajar di dalam kelas dengan suasana cerah dan penuh semangat" class="mt-4 rounded shadow" height="200" src="https://storage.googleapis.com/a1aa/image/4984e69f-9bfd-468b-407c-ce842c33fa20.jpg" width="400"/>
+     </div>
+     <!-- Kelas XI-1 -->
+     <div class="border border-gray-300 rounded-lg p-5 shadow-sm bg-blue-50">
+      <h3 class="text-xl font-semibold mb-3 text-blue-900">
+       Kelas XI-1
+      </h3>
+      <ul class="list-disc list-inside space-y-1 text-gray-700">
+       <li>
+        Kelas XI-1 (1 kelas dari 2 kelas XI)
+       </li>
+      </ul>
+      <img alt="Siswa kelas XI-1 sedang berdiskusi kelompok di ruang kelas dengan papan tulis di belakang" class="mt-4 rounded shadow" height="200" src="https://storage.googleapis.com/a1aa/image/8c61790f-6129-490f-916d-4e0aee96e15b.jpg" width="400"/>
+     </div>
+     <!-- Kelas XI-2 -->
+     <div class="border border-gray-300 rounded-lg p-5 shadow-sm bg-blue-50">
+      <h3 class="text-xl font-semibold mb-3 text-blue-900">
+       Kelas XI-2
+      </h3>
+      <ul class="list-disc list-inside space-y-1 text-gray-700">
+       <li>
+        Kelas XI-2 (2 dari 2 kelas XI)
+       </li>
+      </ul>
+      <img alt="Siswa kelas XI-2 sedang mengerjakan tugas kelompok di meja bundar dengan laptop dan buku" class="mt-4 rounded shadow" height="200" src="https://storage.googleapis.com/a1aa/image/d30f4708-6e0c-4bd1-215f-6180e7ad5934.jpg" width="400"/>
+     </div>
+     <!-- Kelas XII-1 -->
+     <div class="border border-gray-300 rounded-lg p-5 shadow-sm bg-blue-50">
+      <h3 class="text-xl font-semibold mb-3 text-blue-900">
+       Kelas XII-1
+      </h3>
+      <ul class="list-disc list-inside space-y-1 text-gray-700">
+       <li>
+        Kelas XII-1 (1 dari 3 kelas XII)
+       </li>
+      </ul>
+      <img alt="Siswa kelas XII-1 sedang melakukan presentasi di depan kelas dengan proyektor dan papan tulis" class="mt-4 rounded shadow" height="200" src="https://storage.googleapis.com/a1aa/image/630152bc-edf1-4320-5642-01cd7fa728ce.jpg" width="400"/>
+     </div>
+     <!-- Kelas XII-2 -->
+     <div class="border border-gray-300 rounded-lg p-5 shadow-sm bg-blue-50">
+      <h3 class="text-xl font-semibold mb-3 text-blue-900">
+       Kelas XII-2
+      </h3>
+      <ul class="list-disc list-inside space-y-1 text-gray-700">
+       <li>
+        Kelas XII-2 (2 dari 3 kelas XII)
+       </li>
+      </ul>
+      <img alt="Siswa kelas XII-2 sedang belajar mandiri di perpustakaan sekolah dengan buku dan laptop" class="mt-4 rounded shadow" height="200" src="https://storage.googleapis.com/a1aa/image/009ff149-cc0a-4edb-f6bc-b279d5ce449d.jpg" width="400"/>
+     </div>
+     <!-- Kelas XII-3 -->
+     <div class="border border-gray-300 rounded-lg p-5 shadow-sm bg-blue-50">
+      <h3 class="text-xl font-semibold mb-3 text-blue-900">
+       Kelas XII-3
+      </h3>
+      <ul class="list-disc list-inside space-y-1 text-gray-700">
+       <li>
+        Kelas XII-3 (3 dari 3 kelas XII)
+       </li>
+      </ul>
+      <img alt="Siswa kelas XII-3 sedang melakukan praktikum di laboratorium dengan alat-alat kimia" class="mt-4 rounded shadow" height="200" src="https://storage.googleapis.com/a1aa/image/6abb1b3c-23e7-4086-ee2e-54968dc95ccb.jpg" width="400"/>
+     </div>
+    </div>
+   </section>
+   <!-- Kontak Section -->
+   <section class="bg-white rounded-lg shadow p-6 max-w-lg mx-auto text-center" id="kontak">
+    <h2 class="text-3xl font-semibold mb-6 text-blue-900">
+     Kontak Informasi
+    </h2>
+    <p class="mb-4 text-gray-700 text-lg">
+     Untuk informasi lebih lanjut, silakan hubungi kami melalui WhatsApp:
+    </p>
+    <a class="inline-flex items-center justify-center space-x-3 bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded shadow transition" href="https://wa.me/6281515561069" rel="noopener noreferrer" target="_blank">
+     <i class="fab fa-whatsapp fa-lg">
+     </i>
+     <span>
+      Chat WA MA Miftahul Ulum
+     </span>
+    </a>
+    <img alt="Ilustrasi logo WhatsApp dengan latar belakang hijau dan tulisan MA Miftahul Ulum sebagai kontak resmi" class="mx-auto mt-6 rounded shadow" height="200" src="https://storage.googleapis.com/a1aa/image/b929651f-c5e0-4bd8-f180-0a982e907adc.jpg" width="400"/>
+   </section>
+  </main>
+  <footer class="bg-blue-900 text-white text-center py-4 mt-12">
+   <p class="text-sm">
+    © 2024 MA Miftahul Ulum. All rights reserved.
+   </p>
+  </footer>
+ </body>
+</html>
